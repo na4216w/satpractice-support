@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAT Practice - Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1e293b;
+            background: #f8fafc;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 28px;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+        .last-updated {
+            color: #64748b;
+            font-size: 14px;
+            margin-bottom: 32px;
+        }
+        h2 {
+            font-size: 20px;
+            color: #1a365d;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        h3 {
+            font-size: 16px;
+            color: #334155;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p { margin-bottom: 12px; }
+        ul {
+            margin-left: 24px;
+            margin-bottom: 12px;
+        }
+        li { margin-bottom: 6px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+        th, td {
+            text-align: left;
+            padding: 10px 12px;
+            border: 1px solid #e2e8f0;
+        }
+        th {
+            background: #f1f5f9;
+            font-weight: 600;
+            color: #334155;
+        }
+        .contact {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 24px;
+        }
+        a { color: #2563eb; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="last-updated">Last updated: February 15, 2026</p>
+
+        <p>SAT Practice ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.</p>
+
+        <h2>1. Information We Collect</h2>
+
+        <h3>a) Account Information</h3>
+        <p>When you sign in with Google, we collect:</p>
+        <ul>
+            <li>Email address</li>
+            <li>Google profile name</li>
+            <li>A unique user identifier</li>
+        </ul>
+        <p>You may also create a nickname for use on the leaderboard.</p>
+
+        <h3>b) Study and Performance Data</h3>
+        <p>As you use the app, we collect data related to your learning progress:</p>
+        <ul>
+            <li>Practice session results (answers, scores, time spent)</li>
+            <li>Module test results</li>
+            <li>Vocabulary learning progress (SRS review data, mastery levels)</li>
+            <li>Study streaks and goals</li>
+            <li>Score projections</li>
+        </ul>
+
+        <h3>c) Device and Usage Data</h3>
+        <p>Our advertising partner (Google AdMob) may collect:</p>
+        <ul>
+            <li>Device identifiers (advertising ID)</li>
+            <li>Device information (model, operating system, screen size)</li>
+            <li>IP address</li>
+            <li>Ad interaction data (impressions, clicks)</li>
+        </ul>
+
+        <h3>d) Data We Do Not Collect</h3>
+        <p>We do not collect:</p>
+        <ul>
+            <li>Location data</li>
+            <li>Photos, camera, or media</li>
+            <li>Contacts or phone numbers</li>
+            <li>Microphone or audio data</li>
+            <li>Biometric data</li>
+        </ul>
+
+        <h2>2. How We Use Your Information</h2>
+        <ul>
+            <li><strong>Provide the service:</strong> Track your study progress, display performance analytics, and sync data across devices.</li>
+            <li><strong>Leaderboard:</strong> Display your nickname and question counts on the public leaderboard.</li>
+            <li><strong>Subscriptions:</strong> Manage your free or premium subscription status.</li>
+            <li><strong>Advertising:</strong> Show ads to free-tier users via Google AdMob.</li>
+            <li><strong>Notifications:</strong> Send local study reminders if you enable them (no push notifications are sent from our servers).</li>
+        </ul>
+
+        <h2>3. Data Storage</h2>
+
+        <h3>a) Local Storage</h3>
+        <p>Your study data is stored locally on your device using AsyncStorage. This data remains on your device and is not accessible to us unless you sign in and sync.</p>
+
+        <h3>b) Cloud Storage</h3>
+        <p>If you sign in with Google, your data is synced to our cloud database hosted on <a href="https://supabase.com" target="_blank">Supabase</a> (PostgreSQL). This enables cross-device syncing and data backup.</p>
+
+        <h2>4. Third-Party Services</h2>
+        <p>We use the following third-party services that may collect or process your data:</p>
+
+        <table>
+            <tr>
+                <th>Service</th>
+                <th>Purpose</th>
+                <th>Data Shared</th>
+            </tr>
+            <tr>
+                <td><strong>Supabase</strong></td>
+                <td>Authentication and cloud data sync</td>
+                <td>Account info, study progress</td>
+            </tr>
+            <tr>
+                <td><strong>Google Sign-In</strong></td>
+                <td>User authentication</td>
+                <td>Google ID token, profile info</td>
+            </tr>
+            <tr>
+                <td><strong>Google AdMob</strong></td>
+                <td>Advertising (free users only)</td>
+                <td>Device ID, IP address, ad interactions</td>
+            </tr>
+            <tr>
+                <td><strong>RevenueCat</strong></td>
+                <td>In-app purchase management</td>
+                <td>User ID, purchase and subscription status</td>
+            </tr>
+        </table>
+
+        <p>Each of these services operates under their own privacy policies. We encourage you to review them:</p>
+        <ul>
+            <li><a href="https://supabase.com/privacy" target="_blank">Supabase Privacy Policy</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+            <li><a href="https://www.revenuecat.com/privacy/" target="_blank">RevenueCat Privacy Policy</a></li>
+        </ul>
+
+        <h2>5. Data Retention</h2>
+        <ul>
+            <li>Local data is stored on your device until you uninstall the app or clear app data.</li>
+            <li>Cloud data is retained as long as your account is active.</li>
+            <li>The app automatically limits stored data (e.g., up to 500 practice sessions, 200 module tests, 1,000 vocabulary reviews).</li>
+        </ul>
+
+        <h2>6. Data Deletion & Account Deletion</h2>
+        <p>You can delete your data at any time:</p>
+        <ul>
+            <li><strong>Local data:</strong> Clear app data or uninstall the app from your device.</li>
+            <li><strong>Cloud data:</strong> Sign out of your account to remove synced data, or request full account deletion as described below.</li>
+        </ul>
+
+        <h3>How to Request Account Deletion</h3>
+        <p>To request complete deletion of your account and all associated data, send an email to <a href="mailto:ascentstudio4216@gmail.com">ascentstudio4216@gmail.com</a> with the following:</p>
+        <ul>
+            <li><strong>Subject:</strong> Account Deletion Request</li>
+            <li><strong>Body:</strong> Include the email address associated with your Google Sign-In account.</li>
+        </ul>
+        <p>Upon receiving your request, we will delete the following within 30 days:</p>
+        <ul>
+            <li>Your authentication account</li>
+            <li>All synced study data (practice sessions, module tests, vocabulary progress)</li>
+            <li>Leaderboard profile and activity</li>
+            <li>Any other data associated with your account</li>
+        </ul>
+        <p>Note: Local data stored on your device is not affected by this process. To remove local data, uninstall the app or clear app data in your device settings.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>SAT Practice is designed for high school students preparing for the SAT exam. We do not knowingly collect personal information from children under 13 years of age. If you believe we have collected data from a child under 13, please contact us so we can promptly delete it.</p>
+
+        <h2>8. Advertising</h2>
+        <p>Free-tier users are shown ads served by Google AdMob. Ad content is limited to a maximum rating of "Teen" (T). Premium subscribers do not see ads. You can manage your ad personalization preferences through your device's Google settings.</p>
+
+        <h2>9. Security</h2>
+        <p>We take reasonable measures to protect your data, including:</p>
+        <ul>
+            <li>Secure HTTPS connections for all data transfers</li>
+            <li>Row-level security on our cloud database</li>
+            <li>Authentication tokens for API access</li>
+        </ul>
+
+        <h2>10. Your Rights</h2>
+        <p>Depending on your jurisdiction, you may have the right to:</p>
+        <ul>
+            <li>Access the personal data we hold about you</li>
+            <li>Request correction of inaccurate data</li>
+            <li>Request deletion of your data</li>
+            <li>Opt out of personalized advertising</li>
+        </ul>
+
+        <h2>11. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+        <h2>12. Contact Us</h2>
+        <div class="contact">
+            <p>If you have questions about this Privacy Policy or wish to exercise your data rights, please contact us at:</p>
+            <p><strong>Email:</strong> ascentstudio4216@gmail.com</p>
+        </div>
+    </div>
+</body>
+</html>
